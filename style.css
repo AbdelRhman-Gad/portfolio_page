@@ -1,0 +1,611 @@
+/*========== Global ==========*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: all 500ms;
+}
+html{
+    scroll-padding-top: 72px;
+}
+body{
+    margin: 0;
+    background-color: #f1f1f1;
+}
+@font-face {
+    font-family: 'heading';
+    src: url(./fonts/Montserrat/Montserrat-VariableFont_wght.ttf);
+}
+@font-face {
+    font-family: paragraphs;
+    src: url(./fonts/Poppins/Poppins-Light.ttf);
+}
+h1,h2,h3,h4,h5,h6,.navbar-brand{
+    font-family: 'heading';
+}
+p{
+    font-family: 'paragraphs';
+    font-weight: 400;
+    line-height: 24px;
+    font-size: 15px;
+    color: rgb(116, 129, 130);
+}
+.header{
+    text-align: center;
+    margin-bottom: 50px;
+}
+.header h3{
+    font-weight: 900;
+    font-size: 40px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+.header h3::after{
+    content: "";
+    width: 100%;
+    height: 30px;
+    background-image: url(./images/dots.png);
+    background-repeat: repeat;
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    z-index: -1;
+}
+/* ==================== */
+
+
+/*========== Header Section (Navbar),(Content) ==========*/
+#home{
+    background-image: linear-gradient(#0000008f) , url(./images/bg.jpg);
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+/* #home nav{
+    background-color: #fff;
+} */
+#home nav .navbar-brand{
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+/* #home nav .navbar-brand:hover{
+    color: #fff;
+}
+#home nav .container ul .nav-link,.navbar-brand{
+    color: #fff;
+} */
+#home nav .container ul li a{
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    font-family: 'paragraphs';
+}
+#home nav .container ul .nav-link{
+    position: relative;
+}
+#home nav .container ul .nav-link::after{
+    content: "";
+    width: 0;
+    height: 2px;
+    background-color: #000;
+    position: absolute;
+    bottom: 0;
+    left: 10px;
+    transition: all 500ms;
+}
+#home nav .container ul .nav-link.active::after , #home nav .container ul .nav-link:hover::after{
+    width: 50%;
+}
+/* #home nav .container ul .the-dropdown::after{
+    content: "";
+    width: 0;
+    height: 0;
+    background-color: transparent;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+#home nav .container ul .the-dropdown:hover::after{
+    width: 0;
+} */
+#home .content h1{
+    font-size: 60px;
+    line-height: 72px;
+    font-weight: 200;
+}
+#home .content h3{
+    font-size: 50px;
+    line-height: 55px;
+    font-weight: 800;
+}
+.textAnimate::after {
+    content: " |";
+    animation: typing 6s infinite alternate;
+    -webkit-animation: typing 6s infinite alternate;
+    font-weight: 400;
+    transition: all 5s;
+}
+@keyframes typing {
+    2% {
+    content: " D|";
+    }
+    4% {
+    content: " De|";
+    }
+    6% {
+    content: " Dev|";
+    }
+    8% {
+    content: " Deve|";
+    }
+    10% {
+    content: " Devel|";
+    }
+    12% {
+    content: " Develo|";
+    }
+    14% {
+    content: " Develop|";
+    }
+    16% {
+    content: " Develope|";
+    }
+    18% {
+    content: " Developer|";
+    }
+    20% {
+    content: " Develope|";
+    }
+    22% {
+    content: " Develop|";
+    }
+    24% {
+    content: " Develo|";
+    }
+    26% {
+    content: " Devel|";
+    }
+    28% {
+    content: " Deve|";
+    }
+    30% {
+    content: " Dev|";
+    }
+    32% {
+    content: " De|";
+    }
+    34% {
+    content: " Des|";
+    }
+    36% {
+    content: " Desi|";
+    }
+    38% {
+    content: " Desig|";
+    }
+    40% {
+    content: " Design|";
+    }
+    42% {
+    content: " Designe|";
+    }
+    44% {
+    content: " Designer|";
+    }
+    46% {
+    content: " Designe|";
+    }
+    48% {
+    content: " Design|";
+    }
+    50% {
+    content: " Desig|";
+    }
+    52% {
+    content: " Desi|";
+    }
+    54% {
+    content: " Des|";
+    }
+    56% {
+    content: " De|";
+    }
+    58% {
+    content: " D|";
+    }
+    60% {
+    content: " L|";
+    }
+    62% {
+    content: " La|";
+    }
+    64% {
+    content: " Lar|";
+    }
+    66% {
+    content: " Larr|";
+    }
+    68% {
+    content: " Larry|";
+    }
+    70% {
+    content: " Larry |";
+    }
+    72% {
+    content: " Larry D|";
+    }
+    74% {
+    content: " Larry Da|";
+    }
+    76% {
+    content: " Larry Dan|";
+    }
+    78% {
+    content: " Larry Dani|";
+    }
+    80% {
+    content: " Larry Danie|";
+    }
+    82% {
+    content: " Larry Daniel|";
+    }
+    84% {
+        content: " Larry Daniels|";
+    }
+    86% {
+        content: " Larry Daniel|";
+    }
+    88% {
+        content: " Larry Danie|";
+    }
+    90% {
+        content: " Larry Dani|";
+    }
+    92% {
+        content: " Larry Dan|";
+    }
+    94% {
+        content: " Larry Da|";
+    }
+    96% {
+        content: "Larry D|";
+    }
+    98% {
+        content: " Larry |";
+    }
+    100% {
+        content: " Larry|";
+    }
+}
+#home .content .socials-icons a{
+    color: #fff;
+    text-decoration: none;
+}
+#home .content .socials-icons span{
+    font-size: 14px;
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.3);
+    display: inline-block;
+}
+/* ==================== */
+
+
+/*========== About Section ==========*/
+#about .container .about-img .img{
+    padding: 0 0 0 30px;
+}
+#about .container .about-img .img::after{
+    content: "";
+    width: 80%;
+    height: 80%;
+    position: absolute;
+    left: 0px;
+    bottom: -30px;
+    background-image: url(./images/dots.png);
+    background-repeat: repeat;
+    z-index: 1;
+}
+#about .container .about-img .img img{
+    z-index: 2;
+}
+#about .container .row .box{
+    padding: 64px 48px;
+    margin-bottom: 3rem;
+}
+#about .container .skills .progress {
+    background-color: #cde1f8;
+    margin: 0.5rem 0 1.2rem 0;
+    border-radius: 0;
+    height: 0.7rem;
+}
+#about .container .about-me .title{
+    position: relative;
+    font-size: 32px;
+}
+#about .container .about-me .title-box p{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 2px;
+    color: #999;
+}
+#about .container .about-me .title-box p span{
+    font-weight: bolder;
+}
+#about .container .about-me .skills .item .skills-progress{
+    width: 100%;
+    padding: 2px 10px;
+    border-radius: 5px;
+    background: #f7f7f7;
+    -webkit-box-shadow: 0px 2px 7px rgba(0, 0, 0, 0.15) inset;
+    box-shadow: 0px 2px 7px rgba(0, 0, 0, 0.15) inset;
+    position: relative;
+}
+#about .container .about-me .skills .item .skills-progress span{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 10%;
+    border-radius: 5px;
+    background-color: #1c1c1c;
+    -webkit-transition: all 1s;
+    transition: all 1s;
+    display: inline-block;
+}
+#about .container .about-me .skills .item .skills-progress span::after{
+    content: attr(data-value);
+    position: absolute;
+    top: 6px;
+    right: 10px;
+    font-size: 11px;
+    color: #fff;
+}
+#about .container .about-me .btns .b1{
+    color: #fff;
+    background-color: #000;
+    border: 1px solid #000;
+    transition: all 500ms;
+}
+#about .container .about-me .btns .b1:hover{
+    color: #000;
+    background-color: transparent;
+}
+#about .container .about-me .btns .b2{
+    color: #000;
+    background-color: transparent;
+    border: 1px solid #000;
+    transition: all 500ms;
+}
+#about .container .about-me .btns .b2:hover{
+    color: #fff;
+    background-color: #000;
+}
+/* ==================== */
+
+
+/*========== Services Section ==========*/
+#services .container .card{
+    background-color: #fff;
+    padding: 3.1rem 2.3rem;
+    border-radius: 5px;
+    margin-bottom: 3rem;
+    text-align: center;
+    box-shadow: 0 13px 8px -10px rgba(0, 0, 0, 0.1);
+}
+#services .container .card .card-icon .icon-circle{
+    transition: all 500ms ease;
+    height: 80px;
+    width: 80px;
+    font-size: 2rem;
+    border-radius: 50%;
+    line-height: 1.55;
+    margin: 0 auto;
+    text-align: center;
+    background-color: #f1f1f1;
+    display: block;
+}
+#services .container .card:hover .icon-circle{
+    background-color: #000;
+}
+#services .container .card:hover .icon-circle i{
+    color: #fff;
+}
+#services .container .card h5{
+    margin-bottom: 15px;
+    font-weight: 800;
+    font-size: 18px;
+}
+/* ==================== */
+
+
+/*========== Works/Portfolio Section ==========*/
+#works .container .nav-pills .nav-link{
+    color: #000;
+}
+#works .container .nav-pills .nav-link.active{
+    background-color: transparent;
+}
+#works .container .nav-pills .nav-link{
+    position: relative;
+}
+#works .container .nav-pills .nav-link.active::after{
+    content: "";
+    width: 75%;
+    height: 2px;
+    background-color: #000;
+    position: absolute;
+    bottom: 0;
+    left: 10px;
+    transition: all 500ms;
+}
+#works .container .item .layer{
+    position: absolute;
+    left: 5px;
+    right: 5px;
+    top: 5px;
+    bottom: 5px;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    opacity: 0;
+    transition: all 700ms;
+}
+#works .container .item .layer .layer-content h5{
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+#works .container .item:hover .layer{
+    opacity: 1;
+}
+#works .container .item .layer i{
+    width: 35px;
+    height: 35px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background: #000;
+    color: #fff;
+    border: 1px solid #000;
+    cursor: pointer;
+}
+#works .container .item .layer i:hover{
+    background-color: transparent;
+    color: #000;
+}
+/* ==================== */
+
+
+/*========== Clients/Testimonials Section ==========*/
+#clients .container .carousel .carousel-indicators [data-bs-target]{
+    width: 10px;
+    height: 10px;
+    background-color: #869791;
+    border-radius: 50%;
+}
+/* ==================== */
+
+
+/*========== Counter Section ==========*/
+#counter{
+    padding: 100px 0px;
+}
+#counter .container .counter-icon i{
+    font-size: 2rem;
+    line-height: 1.55;
+    margin: 0 auto;
+    text-align: center;
+    display: block;
+}
+#counter .container .counter-box .counter-content h3{
+    font-weight: 900;
+}
+#counter .container .counter-box .counter-content p{
+    font-weight: 600;
+}
+/* ==================== */
+
+
+/*========== Team Section ==========*/
+#team .container .card .card-body{
+    border-radius: 0 0 6px 6px;
+}
+#team .container .card .img-layer .layer{
+    position: absolute;
+    left: 5px;
+    right: 5px;
+    top: 5px;
+    bottom: 5px;
+    background-color: #ffffffed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    opacity: 0;
+    transform: rotateY(180deg) scale(0.5, 0.5);
+    transition: all 700ms;
+}
+#team .container .card:hover .layer{
+    opacity: 1;
+    transform: rotateY(0deg);
+}
+#team .container .card .img-layer img{
+    transition: all 700ms;
+}
+#team .container .card:hover .img-layer img{
+    transform: scale(1.3);
+}
+#team .container .card .layer i{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background: #000;
+    color: #fff;
+    border: 1px solid #000;
+    cursor: pointer;
+}
+#team .container .card .layer i:hover{
+    background-color: transparent;
+    color: #000;
+}
+#team .container .card .card-body{
+    background-color: rgba(52, 52, 52, .8);
+    padding-bottom: 10px;
+}
+/* ==================== */
+
+
+/*========== Contact Section ==========*/
+#contact .container .item .icon-circle{
+    transition: all 500ms ease;
+    height: 80px;
+    width: 80px;
+    font-size: 2rem;
+    border-radius: 50%;
+    line-height: 1.55;
+    margin: 0 auto;
+    text-align: center;
+    background-color: #f1f1f1;
+    display: block;
+}
+#contact .container .item:hover .icon-circle{
+    background-color: #000;
+}
+#contact .container .item:hover .icon-circle i{
+    color: #fff;
+}
+#contact .container .contact-form form .form-btn{
+    color: #fff;
+    background-color: #000;
+    border: 1px solid #000;
+    transition: all 500ms;
+}
+#contact .container .contact-form form .form-btn:hover{
+    color: #000;
+    background-color: transparent;
+}
+/* ==================== */
+
+
+/*========== Footer Section ==========*/
+footer{
+    background-color: #1c1c1c;
+    padding: 30px;
+}
+footer p {
+    font-size: 13px;
+    word-spacing: 2px;
+}
+/* ==================== */
